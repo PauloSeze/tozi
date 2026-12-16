@@ -1,0 +1,383 @@
+﻿Período de 2026;Grupo;Indicador;Valor;Base para percentual;Percentual (%);Unidade do valor
+15/10 a 14/11;Total;Conversas com IA principal;1937;;;quantidade
+15/10 a 14/11;Total;Contatos distintos;1880;;;quantidade
+15/10 a 14/11;Total;Primeira fala da IA fora do expediente;939;1937;48,48;quantidade
+15/10 a 14/11;Total;Primeira saída da IA após entrada;1735;1937;89,57;quantidade
+15/10 a 14/11;Total;Tempo mediano de primeira resposta;36,6;;;segundos
+15/10 a 14/11;Total;Tempo de primeira resposta no percentil 90;83,3;;;segundos
+15/10 a 14/11;Total;Primeira resposta da IA em até 60 segundos;1175;1735;67,72;quantidade
+15/10 a 14/11;Total;Cliente voltou a falar em 24 horas;1606;1898;84,62;quantidade
+15/10 a 14/11;Total;Repasses com 24 horas de observação;1598;;;quantidade
+15/10 a 14/11;Total;Resposta humana em até duas horas após repasse;644;1598;40,3;quantidade
+15/10 a 14/11;Total;Resposta humana em até 24 horas após repasse;1009;1598;63,14;quantidade
+15/10 a 14/11;Total;Resposta humana após 24 horas até o corte;73;1598;4,57;quantidade
+15/10 a 14/11;Total;Sem resposta humana até o corte após repasse;516;1598;32,29;quantidade
+15/10 a 14/11;Total;Conversas com avaliação elegível;1806;1937;93,24;quantidade
+15/10 a 14/11;Total;Nota automática média;8,126;;;pontos de 0 a 10
+15/10 a 14/11;Total;Nota de 0 a 4;91;1806;5,04;quantidade
+15/10 a 14/11;Total;Nota de 5 a 6;149;1806;8,25;quantidade
+15/10 a 14/11;Total;Nota de 7 a 8;435;1806;24,09;quantidade
+15/10 a 14/11;Total;Nota de 9 a 10;1131;1806;62,62;quantidade
+15/10 a 14/11;Total;Com três sinais positivos conforme página 3;601;1534;39,18;quantidade
+15/10 a 14/11;Total;Marcada como qualificada ao menos uma vez;194;1937;10,02;quantidade
+15/10 a 14/11;Total;Conversas com participação;1937;;;quantidade
+15/10 a 14/11;Total;Mensagens públicas de autoria da IA;19915;;;quantidade
+15/10 a 14/11;Clara como principal;Conversas com IA principal;658;;;quantidade
+15/10 a 14/11;Clara como principal;Contatos distintos;608;;;quantidade
+15/10 a 14/11;Clara como principal;Primeira fala da IA fora do expediente;253;658;38,45;quantidade
+15/10 a 14/11;Clara como principal;Primeira saída da IA após entrada;477;658;72,49;quantidade
+15/10 a 14/11;Clara como principal;Tempo mediano de primeira resposta;30,1;;;segundos
+15/10 a 14/11;Clara como principal;Tempo de primeira resposta no percentil 90;47,6;;;segundos
+15/10 a 14/11;Clara como principal;Primeira resposta da IA em até 60 segundos;456;477;95,6;quantidade
+15/10 a 14/11;Clara como principal;Cliente voltou a falar em 24 horas;508;650;78,15;quantidade
+15/10 a 14/11;Clara como principal;Repasses com 24 horas de observação;520;;;quantidade
+15/10 a 14/11;Clara como principal;Resposta humana em até duas horas após repasse;274;520;52,69;quantidade
+15/10 a 14/11;Clara como principal;Resposta humana em até 24 horas após repasse;383;520;73,65;quantidade
+15/10 a 14/11;Clara como principal;Resposta humana após 24 horas até o corte;18;520;3,46;quantidade
+15/10 a 14/11;Clara como principal;Sem resposta humana até o corte após repasse;119;520;22,88;quantidade
+15/10 a 14/11;Clara como principal;Conversas com avaliação elegível;578;658;87,84;quantidade
+15/10 a 14/11;Clara como principal;Nota automática média;7,96;;;pontos de 0 a 10
+15/10 a 14/11;Clara como principal;Nota de 0 a 4;41;578;7,09;quantidade
+15/10 a 14/11;Clara como principal;Nota de 5 a 6;41;578;7,09;quantidade
+15/10 a 14/11;Clara como principal;Nota de 7 a 8;170;578;29,41;quantidade
+15/10 a 14/11;Clara como principal;Nota de 9 a 10;326;578;56,4;quantidade
+15/10 a 14/11;Clara como principal;Com três sinais positivos conforme página 3;213;470;45,32;quantidade
+15/10 a 14/11;Clara como principal;Marcada como qualificada ao menos uma vez;29;658;4,41;quantidade
+15/10 a 14/11;Clara em qualquer participação;Conversas com participação;1136;;;quantidade
+15/10 a 14/11;Clara em qualquer participação;Mensagens públicas de autoria da IA;4258;;;quantidade
+15/10 a 14/11;Júlia como principal;Conversas com IA principal;696;;;quantidade
+15/10 a 14/11;Júlia como principal;Contatos distintos;696;;;quantidade
+15/10 a 14/11;Júlia como principal;Primeira fala da IA fora do expediente;416;696;59,77;quantidade
+15/10 a 14/11;Júlia como principal;Primeira saída da IA após entrada;693;696;99,57;quantidade
+15/10 a 14/11;Júlia como principal;Tempo mediano de primeira resposta;57,1;;;segundos
+15/10 a 14/11;Júlia como principal;Tempo de primeira resposta no percentil 90;79,1;;;segundos
+15/10 a 14/11;Júlia como principal;Primeira resposta da IA em até 60 segundos;387;693;55,84;quantidade
+15/10 a 14/11;Júlia como principal;Cliente voltou a falar em 24 horas;557;677;82,27;quantidade
+15/10 a 14/11;Júlia como principal;Repasses com 24 horas de observação;543;;;quantidade
+15/10 a 14/11;Júlia como principal;Resposta humana em até duas horas após repasse;79;543;14,55;quantidade
+15/10 a 14/11;Júlia como principal;Resposta humana em até 24 horas após repasse;161;543;29,65;quantidade
+15/10 a 14/11;Júlia como principal;Resposta humana após 24 horas até o corte;10;543;1,84;quantidade
+15/10 a 14/11;Júlia como principal;Sem resposta humana até o corte após repasse;372;543;68,51;quantidade
+15/10 a 14/11;Júlia como principal;Conversas com avaliação elegível;666;696;95,69;quantidade
+15/10 a 14/11;Júlia como principal;Nota automática média;8,24;;;pontos de 0 a 10
+15/10 a 14/11;Júlia como principal;Nota de 0 a 4;33;666;4,95;quantidade
+15/10 a 14/11;Júlia como principal;Nota de 5 a 6;46;666;6,91;quantidade
+15/10 a 14/11;Júlia como principal;Nota de 7 a 8;138;666;20,72;quantidade
+15/10 a 14/11;Júlia como principal;Nota de 9 a 10;449;666;67,42;quantidade
+15/10 a 14/11;Júlia como principal;Com três sinais positivos conforme página 3;114;537;21,23;quantidade
+15/10 a 14/11;Júlia como principal;Marcada como qualificada ao menos uma vez;125;696;17,96;quantidade
+15/10 a 14/11;Júlia em qualquer participação;Conversas com participação;809;;;quantidade
+15/10 a 14/11;Júlia em qualquer participação;Mensagens públicas de autoria da IA;8551;;;quantidade
+15/10 a 14/11;Bruna como principal;Conversas com IA principal;508;;;quantidade
+15/10 a 14/11;Bruna como principal;Contatos distintos;506;;;quantidade
+15/10 a 14/11;Bruna como principal;Primeira fala da IA fora do expediente;241;508;47,44;quantidade
+15/10 a 14/11;Bruna como principal;Primeira saída da IA após entrada;499;508;98,23;quantidade
+15/10 a 14/11;Bruna como principal;Tempo mediano de primeira resposta;48,8;;;segundos
+15/10 a 14/11;Bruna como principal;Tempo de primeira resposta no percentil 90;92,5;;;segundos
+15/10 a 14/11;Bruna como principal;Primeira resposta da IA em até 60 segundos;295;499;59,12;quantidade
+15/10 a 14/11;Bruna como principal;Cliente voltou a falar em 24 horas;470;498;94,38;quantidade
+15/10 a 14/11;Bruna como principal;Repasses com 24 horas de observação;466;;;quantidade
+15/10 a 14/11;Bruna como principal;Resposta humana em até duas horas após repasse;252;466;54,08;quantidade
+15/10 a 14/11;Bruna como principal;Resposta humana em até 24 horas após repasse;405;466;86,91;quantidade
+15/10 a 14/11;Bruna como principal;Resposta humana após 24 horas até o corte;45;466;9,66;quantidade
+15/10 a 14/11;Bruna como principal;Sem resposta humana até o corte após repasse;16;466;3,43;quantidade
+15/10 a 14/11;Bruna como principal;Conversas com avaliação elegível;492;508;96,85;quantidade
+15/10 a 14/11;Bruna como principal;Nota automática média;8,114;;;pontos de 0 a 10
+15/10 a 14/11;Bruna como principal;Nota de 0 a 4;16;492;3,25;quantidade
+15/10 a 14/11;Bruna como principal;Nota de 5 a 6;60;492;12,2;quantidade
+15/10 a 14/11;Bruna como principal;Nota de 7 a 8;112;492;22,76;quantidade
+15/10 a 14/11;Bruna como principal;Nota de 9 a 10;304;492;61,79;quantidade
+15/10 a 14/11;Bruna como principal;Com três sinais positivos conforme página 3;231;461;50,11;quantidade
+15/10 a 14/11;Bruna como principal;Marcada como qualificada ao menos uma vez;34;508;6,69;quantidade
+15/10 a 14/11;Bruna em qualquer participação;Conversas com participação;540;;;quantidade
+15/10 a 14/11;Bruna em qualquer participação;Mensagens públicas de autoria da IA;6479;;;quantidade
+15/10 a 14/11;Letícia como principal;Conversas com IA principal;46;;;quantidade
+15/10 a 14/11;Letícia como principal;Contatos distintos;46;;;quantidade
+15/10 a 14/11;Letícia como principal;Primeira fala da IA fora do expediente;20;46;43,48;quantidade
+15/10 a 14/11;Letícia como principal;Primeira saída da IA após entrada;39;46;84,78;quantidade
+15/10 a 14/11;Letícia como principal;Tempo mediano de primeira resposta;67,8;;;segundos
+15/10 a 14/11;Letícia como principal;Tempo de primeira resposta no percentil 90;173,7;;;segundos
+15/10 a 14/11;Letícia como principal;Primeira resposta da IA em até 60 segundos;15;39;38,46;quantidade
+15/10 a 14/11;Letícia como principal;Cliente voltou a falar em 24 horas;43;45;95,56;quantidade
+15/10 a 14/11;Letícia como principal;Repasses com 24 horas de observação;44;;;quantidade
+15/10 a 14/11;Letícia como principal;Resposta humana em até duas horas após repasse;29;44;65,91;quantidade
+15/10 a 14/11;Letícia como principal;Resposta humana em até 24 horas após repasse;42;44;95,45;quantidade
+15/10 a 14/11;Letícia como principal;Resposta humana após 24 horas até o corte;0;44;0,0;quantidade
+15/10 a 14/11;Letícia como principal;Sem resposta humana até o corte após repasse;2;44;4,55;quantidade
+15/10 a 14/11;Letícia como principal;Conversas com avaliação elegível;42;46;91,3;quantidade
+15/10 a 14/11;Letícia como principal;Nota automática média;8,571;;;pontos de 0 a 10
+15/10 a 14/11;Letícia como principal;Nota de 0 a 4;0;42;0,0;quantidade
+15/10 a 14/11;Letícia como principal;Nota de 5 a 6;1;42;2,38;quantidade
+15/10 a 14/11;Letícia como principal;Nota de 7 a 8;11;42;26,19;quantidade
+15/10 a 14/11;Letícia como principal;Nota de 9 a 10;30;42;71,43;quantidade
+15/10 a 14/11;Letícia como principal;Com três sinais positivos conforme página 3;28;41;68,29;quantidade
+15/10 a 14/11;Letícia como principal;Marcada como qualificada ao menos uma vez;0;46;0,0;quantidade
+15/10 a 14/11;Letícia em qualquer participação;Conversas com participação;104;;;quantidade
+15/10 a 14/11;Letícia em qualquer participação;Mensagens públicas de autoria da IA;250;;;quantidade
+15/10 a 14/11;Marina como principal;Conversas com IA principal;27;;;quantidade
+15/10 a 14/11;Marina como principal;Contatos distintos;27;;;quantidade
+15/10 a 14/11;Marina como principal;Primeira fala da IA fora do expediente;8;27;29,63;quantidade
+15/10 a 14/11;Marina como principal;Primeira saída da IA após entrada;26;27;96,3;quantidade
+15/10 a 14/11;Marina como principal;Tempo mediano de primeira resposta;27,5;;;segundos
+15/10 a 14/11;Marina como principal;Tempo de primeira resposta no percentil 90;68,8;;;segundos
+15/10 a 14/11;Marina como principal;Primeira resposta da IA em até 60 segundos;22;26;84,62;quantidade
+15/10 a 14/11;Marina como principal;Cliente voltou a falar em 24 horas;26;26;100,0;quantidade
+15/10 a 14/11;Marina como principal;Repasses com 24 horas de observação;23;;;quantidade
+15/10 a 14/11;Marina como principal;Resposta humana em até duas horas após repasse;9;23;39,13;quantidade
+15/10 a 14/11;Marina como principal;Resposta humana em até 24 horas após repasse;16;23;69,57;quantidade
+15/10 a 14/11;Marina como principal;Resposta humana após 24 horas até o corte;0;23;0,0;quantidade
+15/10 a 14/11;Marina como principal;Sem resposta humana até o corte após repasse;7;23;30,43;quantidade
+15/10 a 14/11;Marina como principal;Conversas com avaliação elegível;26;27;96,3;quantidade
+15/10 a 14/11;Marina como principal;Nota automática média;8,346;;;pontos de 0 a 10
+15/10 a 14/11;Marina como principal;Nota de 0 a 4;1;26;3,85;quantidade
+15/10 a 14/11;Marina como principal;Nota de 5 a 6;1;26;3,85;quantidade
+15/10 a 14/11;Marina como principal;Nota de 7 a 8;4;26;15,38;quantidade
+15/10 a 14/11;Marina como principal;Nota de 9 a 10;20;26;76,92;quantidade
+15/10 a 14/11;Marina como principal;Com três sinais positivos conforme página 3;13;23;56,52;quantidade
+15/10 a 14/11;Marina como principal;Marcada como qualificada ao menos uma vez;6;27;22,22;quantidade
+15/10 a 14/11;Marina em qualquer participação;Conversas com participação;29;;;quantidade
+15/10 a 14/11;Marina em qualquer participação;Mensagens públicas de autoria da IA;371;;;quantidade
+15/10 a 14/11;Rafa como principal;Conversas com IA principal;2;;;quantidade
+15/10 a 14/11;Rafa como principal;Contatos distintos;2;;;quantidade
+15/10 a 14/11;Rafa como principal;Primeira fala da IA fora do expediente;1;2;50,0;quantidade
+15/10 a 14/11;Rafa como principal;Primeira saída da IA após entrada;1;2;50,0;quantidade
+15/10 a 14/11;Rafa como principal;Tempo mediano de primeira resposta;73,1;;;segundos
+15/10 a 14/11;Rafa como principal;Tempo de primeira resposta no percentil 90;73,1;;;segundos
+15/10 a 14/11;Rafa como principal;Primeira resposta da IA em até 60 segundos;0;1;0,0;quantidade
+15/10 a 14/11;Rafa como principal;Cliente voltou a falar em 24 horas;2;2;100,0;quantidade
+15/10 a 14/11;Rafa como principal;Repasses com 24 horas de observação;2;;;quantidade
+15/10 a 14/11;Rafa como principal;Resposta humana em até duas horas após repasse;1;2;50,0;quantidade
+15/10 a 14/11;Rafa como principal;Resposta humana em até 24 horas após repasse;2;2;100,0;quantidade
+15/10 a 14/11;Rafa como principal;Resposta humana após 24 horas até o corte;0;2;0,0;quantidade
+15/10 a 14/11;Rafa como principal;Sem resposta humana até o corte após repasse;0;2;0,0;quantidade
+15/10 a 14/11;Rafa como principal;Conversas com avaliação elegível;2;2;100,0;quantidade
+15/10 a 14/11;Rafa como principal;Nota automática média;9;;;pontos de 0 a 10
+15/10 a 14/11;Rafa como principal;Nota de 0 a 4;0;2;0,0;quantidade
+15/10 a 14/11;Rafa como principal;Nota de 5 a 6;0;2;0,0;quantidade
+15/10 a 14/11;Rafa como principal;Nota de 7 a 8;0;2;0,0;quantidade
+15/10 a 14/11;Rafa como principal;Nota de 9 a 10;2;2;100,0;quantidade
+15/10 a 14/11;Rafa como principal;Com três sinais positivos conforme página 3;2;2;100,0;quantidade
+15/10 a 14/11;Rafa como principal;Marcada como qualificada ao menos uma vez;0;2;0,0;quantidade
+15/10 a 14/11;Rafa em qualquer participação;Conversas com participação;3;;;quantidade
+15/10 a 14/11;Rafa em qualquer participação;Mensagens públicas de autoria da IA;6;;;quantidade
+14/11 a 14/12;Total;Conversas com IA principal;1935;;;quantidade
+14/11 a 14/12;Total;Contatos distintos;1878;;;quantidade
+14/11 a 14/12;Total;Primeira fala da IA fora do expediente;944;1935;48,79;quantidade
+14/11 a 14/12;Total;Primeira saída da IA após entrada;1757;1935;90,8;quantidade
+14/11 a 14/12;Total;Tempo mediano de primeira resposta;54,4;;;segundos
+14/11 a 14/12;Total;Tempo de primeira resposta no percentil 90;86,9;;;segundos
+14/11 a 14/12;Total;Primeira resposta da IA em até 60 segundos;1009;1757;57,43;quantidade
+14/11 a 14/12;Total;Cliente voltou a falar em 24 horas;1582;1868;84,69;quantidade
+14/11 a 14/12;Total;Repasses com 24 horas de observação;1622;;;quantidade
+14/11 a 14/12;Total;Resposta humana em até duas horas após repasse;703;1622;43,34;quantidade
+14/11 a 14/12;Total;Resposta humana em até 24 horas após repasse;1089;1622;67,14;quantidade
+14/11 a 14/12;Total;Resposta humana após 24 horas até o corte;159;1622;9,8;quantidade
+14/11 a 14/12;Total;Sem resposta humana até o corte após repasse;374;1622;23,06;quantidade
+14/11 a 14/12;Total;Conversas com avaliação elegível;1796;1935;92,82;quantidade
+14/11 a 14/12;Total;Nota automática média;8,489;;;pontos de 0 a 10
+14/11 a 14/12;Total;Nota de 0 a 4;15;1796;0,84;quantidade
+14/11 a 14/12;Total;Nota de 5 a 6;92;1796;5,12;quantidade
+14/11 a 14/12;Total;Nota de 7 a 8;466;1796;25,95;quantidade
+14/11 a 14/12;Total;Nota de 9 a 10;1223;1796;68,1;quantidade
+14/11 a 14/12;Total;Com três sinais positivos conforme página 3;656;1543;42,51;quantidade
+14/11 a 14/12;Total;Marcada como qualificada ao menos uma vez;165;1935;8,53;quantidade
+14/11 a 14/12;Total;Conversas com participação;1935;;;quantidade
+14/11 a 14/12;Total;Mensagens públicas de autoria da IA;15219;;;quantidade
+14/11 a 14/12;Clara como principal;Conversas com IA principal;631;;;quantidade
+14/11 a 14/12;Clara como principal;Contatos distintos;602;;;quantidade
+14/11 a 14/12;Clara como principal;Primeira fala da IA fora do expediente;204;631;32,33;quantidade
+14/11 a 14/12;Clara como principal;Primeira saída da IA após entrada;491;631;77,81;quantidade
+14/11 a 14/12;Clara como principal;Tempo mediano de primeira resposta;34,9;;;segundos
+14/11 a 14/12;Clara como principal;Tempo de primeira resposta no percentil 90;57,4;;;segundos
+14/11 a 14/12;Clara como principal;Primeira resposta da IA em até 60 segundos;445;491;90,63;quantidade
+14/11 a 14/12;Clara como principal;Cliente voltou a falar em 24 horas;529;613;86,3;quantidade
+14/11 a 14/12;Clara como principal;Repasses com 24 horas de observação;530;;;quantidade
+14/11 a 14/12;Clara como principal;Resposta humana em até duas horas após repasse;320;530;60,38;quantidade
+14/11 a 14/12;Clara como principal;Resposta humana em até 24 horas após repasse;469;530;88,49;quantidade
+14/11 a 14/12;Clara como principal;Resposta humana após 24 horas até o corte;38;530;7,17;quantidade
+14/11 a 14/12;Clara como principal;Sem resposta humana até o corte após repasse;23;530;4,34;quantidade
+14/11 a 14/12;Clara como principal;Conversas com avaliação elegível;559;631;88,59;quantidade
+14/11 a 14/12;Clara como principal;Nota automática média;8,556;;;pontos de 0 a 10
+14/11 a 14/12;Clara como principal;Nota de 0 a 4;6;559;1,07;quantidade
+14/11 a 14/12;Clara como principal;Nota de 5 a 6;16;559;2,86;quantidade
+14/11 a 14/12;Clara como principal;Nota de 7 a 8;158;559;28,26;quantidade
+14/11 a 14/12;Clara como principal;Nota de 9 a 10;379;559;67,8;quantidade
+14/11 a 14/12;Clara como principal;Com três sinais positivos conforme página 3;274;472;58,05;quantidade
+14/11 a 14/12;Clara como principal;Marcada como qualificada ao menos uma vez;0;631;0,0;quantidade
+14/11 a 14/12;Clara em qualquer participação;Conversas com participação;943;;;quantidade
+14/11 a 14/12;Clara em qualquer participação;Mensagens públicas de autoria da IA;2235;;;quantidade
+14/11 a 14/12;Júlia como principal;Conversas com IA principal;565;;;quantidade
+14/11 a 14/12;Júlia como principal;Contatos distintos;565;;;quantidade
+14/11 a 14/12;Júlia como principal;Primeira fala da IA fora do expediente;356;565;63,01;quantidade
+14/11 a 14/12;Júlia como principal;Primeira saída da IA após entrada;562;565;99,47;quantidade
+14/11 a 14/12;Júlia como principal;Tempo mediano de primeira resposta;63,4;;;segundos
+14/11 a 14/12;Júlia como principal;Tempo de primeira resposta no percentil 90;78,8;;;segundos
+14/11 a 14/12;Júlia como principal;Primeira resposta da IA em até 60 segundos;192;562;34,16;quantidade
+14/11 a 14/12;Júlia como principal;Cliente voltou a falar em 24 horas;405;549;73,77;quantidade
+14/11 a 14/12;Júlia como principal;Repasses com 24 horas de observação;403;;;quantidade
+14/11 a 14/12;Júlia como principal;Resposta humana em até duas horas após repasse;28;403;6,95;quantidade
+14/11 a 14/12;Júlia como principal;Resposta humana em até 24 horas após repasse;63;403;15,63;quantidade
+14/11 a 14/12;Júlia como principal;Resposta humana após 24 horas até o corte;11;403;2,73;quantidade
+14/11 a 14/12;Júlia como principal;Sem resposta humana até o corte após repasse;329;403;81,64;quantidade
+14/11 a 14/12;Júlia como principal;Conversas com avaliação elegível;539;565;95,4;quantidade
+14/11 a 14/12;Júlia como principal;Nota automática média;8,497;;;pontos de 0 a 10
+14/11 a 14/12;Júlia como principal;Nota de 0 a 4;6;539;1,11;quantidade
+14/11 a 14/12;Júlia como principal;Nota de 5 a 6;26;539;4,82;quantidade
+14/11 a 14/12;Júlia como principal;Nota de 7 a 8;135;539;25,05;quantidade
+14/11 a 14/12;Júlia como principal;Nota de 9 a 10;372;539;69,02;quantidade
+14/11 a 14/12;Júlia como principal;Com três sinais positivos conforme página 3;34;393;8,65;quantidade
+14/11 a 14/12;Júlia como principal;Marcada como qualificada ao menos uma vez;106;565;18,76;quantidade
+14/11 a 14/12;Júlia em qualquer participação;Conversas com participação;590;;;quantidade
+14/11 a 14/12;Júlia em qualquer participação;Mensagens públicas de autoria da IA;5880;;;quantidade
+14/11 a 14/12;Bruna como principal;Conversas com IA principal;554;;;quantidade
+14/11 a 14/12;Bruna como principal;Contatos distintos;553;;;quantidade
+14/11 a 14/12;Bruna como principal;Primeira fala da IA fora do expediente;304;554;54,87;quantidade
+14/11 a 14/12;Bruna como principal;Primeira saída da IA após entrada;537;554;96,93;quantidade
+14/11 a 14/12;Bruna como principal;Tempo mediano de primeira resposta;56,6;;;segundos
+14/11 a 14/12;Bruna como principal;Tempo de primeira resposta no percentil 90;100,7;;;segundos
+14/11 a 14/12;Bruna como principal;Primeira resposta da IA em até 60 segundos;281;537;52,33;quantidade
+14/11 a 14/12;Bruna como principal;Cliente voltou a falar em 24 horas;479;527;90,89;quantidade
+14/11 a 14/12;Bruna como principal;Repasses com 24 horas de observação;517;;;quantidade
+14/11 a 14/12;Bruna como principal;Resposta humana em até duas horas após repasse;239;517;46,23;quantidade
+14/11 a 14/12;Bruna como principal;Resposta humana em até 24 horas após repasse;405;517;78,34;quantidade
+14/11 a 14/12;Bruna como principal;Resposta humana após 24 horas até o corte;99;517;19,15;quantidade
+14/11 a 14/12;Bruna como principal;Sem resposta humana até o corte após repasse;13;517;2,51;quantidade
+14/11 a 14/12;Bruna como principal;Conversas com avaliação elegível;518;554;93,5;quantidade
+14/11 a 14/12;Bruna como principal;Nota automática média;8,32;;;pontos de 0 a 10
+14/11 a 14/12;Bruna como principal;Nota de 0 a 4;3;518;0,58;quantidade
+14/11 a 14/12;Bruna como principal;Nota de 5 a 6;47;518;9,07;quantidade
+14/11 a 14/12;Bruna como principal;Nota de 7 a 8;135;518;26,06;quantidade
+14/11 a 14/12;Bruna como principal;Nota de 9 a 10;333;518;64,29;quantidade
+14/11 a 14/12;Bruna como principal;Com três sinais positivos conforme página 3;236;508;46,46;quantidade
+14/11 a 14/12;Bruna como principal;Marcada como qualificada ao menos uma vez;43;554;7,76;quantidade
+14/11 a 14/12;Bruna em qualquer participação;Conversas com participação;569;;;quantidade
+14/11 a 14/12;Bruna em qualquer participação;Mensagens públicas de autoria da IA;5953;;;quantidade
+14/11 a 14/12;Letícia como principal;Conversas com IA principal;151;;;quantidade
+14/11 a 14/12;Letícia como principal;Contatos distintos;147;;;quantidade
+14/11 a 14/12;Letícia como principal;Primeira fala da IA fora do expediente;65;151;43,05;quantidade
+14/11 a 14/12;Letícia como principal;Primeira saída da IA após entrada;134;151;88,74;quantidade
+14/11 a 14/12;Letícia como principal;Tempo mediano de primeira resposta;56,9;;;segundos
+14/11 a 14/12;Letícia como principal;Tempo de primeira resposta no percentil 90;85,1;;;segundos
+14/11 a 14/12;Letícia como principal;Primeira resposta da IA em até 60 segundos;74;134;55,22;quantidade
+14/11 a 14/12;Letícia como principal;Cliente voltou a falar em 24 horas;139;147;94,56;quantidade
+14/11 a 14/12;Letícia como principal;Repasses com 24 horas de observação;141;;;quantidade
+14/11 a 14/12;Letícia como principal;Resposta humana em até duas horas após repasse;104;141;73,76;quantidade
+14/11 a 14/12;Letícia como principal;Resposta humana em até 24 horas após repasse;128;141;90,78;quantidade
+14/11 a 14/12;Letícia como principal;Resposta humana após 24 horas até o corte;9;141;6,38;quantidade
+14/11 a 14/12;Letícia como principal;Sem resposta humana até o corte após repasse;4;141;2,84;quantidade
+14/11 a 14/12;Letícia como principal;Conversas com avaliação elegível;148;151;98,01;quantidade
+14/11 a 14/12;Letícia como principal;Nota automática média;8,736;;;pontos de 0 a 10
+14/11 a 14/12;Letícia como principal;Nota de 0 a 4;0;148;0,0;quantidade
+14/11 a 14/12;Letícia como principal;Nota de 5 a 6;3;148;2,03;quantidade
+14/11 a 14/12;Letícia como principal;Nota de 7 a 8;31;148;20,95;quantidade
+14/11 a 14/12;Letícia como principal;Nota de 9 a 10;114;148;77,03;quantidade
+14/11 a 14/12;Letícia como principal;Com três sinais positivos conforme página 3;93;140;66,43;quantidade
+14/11 a 14/12;Letícia como principal;Marcada como qualificada ao menos uma vez;0;151;0,0;quantidade
+14/11 a 14/12;Letícia em qualquer participação;Conversas com participação;303;;;quantidade
+14/11 a 14/12;Letícia em qualquer participação;Mensagens públicas de autoria da IA;833;;;quantidade
+14/11 a 14/12;Marina como principal;Conversas com IA principal;32;;;quantidade
+14/11 a 14/12;Marina como principal;Contatos distintos;31;;;quantidade
+14/11 a 14/12;Marina como principal;Primeira fala da IA fora do expediente;15;32;46,88;quantidade
+14/11 a 14/12;Marina como principal;Primeira saída da IA após entrada;31;32;96,88;quantidade
+14/11 a 14/12;Marina como principal;Tempo mediano de primeira resposta;59,7;;;segundos
+14/11 a 14/12;Marina como principal;Tempo de primeira resposta no percentil 90;96,4;;;segundos
+14/11 a 14/12;Marina como principal;Primeira resposta da IA em até 60 segundos;16;31;51,61;quantidade
+14/11 a 14/12;Marina como principal;Cliente voltou a falar em 24 horas;29;30;96,67;quantidade
+14/11 a 14/12;Marina como principal;Repasses com 24 horas de observação;29;;;quantidade
+14/11 a 14/12;Marina como principal;Resposta humana em até duas horas após repasse;11;29;37,93;quantidade
+14/11 a 14/12;Marina como principal;Resposta humana em até 24 horas após repasse;23;29;79,31;quantidade
+14/11 a 14/12;Marina como principal;Resposta humana após 24 horas até o corte;1;29;3,45;quantidade
+14/11 a 14/12;Marina como principal;Sem resposta humana até o corte após repasse;5;29;17,24;quantidade
+14/11 a 14/12;Marina como principal;Conversas com avaliação elegível;30;32;93,75;quantidade
+14/11 a 14/12;Marina como principal;Nota automática média;8,767;;;pontos de 0 a 10
+14/11 a 14/12;Marina como principal;Nota de 0 a 4;0;30;0,0;quantidade
+14/11 a 14/12;Marina como principal;Nota de 5 a 6;0;30;0,0;quantidade
+14/11 a 14/12;Marina como principal;Nota de 7 a 8;6;30;20,0;quantidade
+14/11 a 14/12;Marina como principal;Nota de 9 a 10;24;30;80,0;quantidade
+14/11 a 14/12;Marina como principal;Com três sinais positivos conforme página 3;19;28;67,86;quantidade
+14/11 a 14/12;Marina como principal;Marcada como qualificada ao menos uma vez;16;32;50,0;quantidade
+14/11 a 14/12;Marina em qualquer participação;Conversas com participação;35;;;quantidade
+14/11 a 14/12;Marina em qualquer participação;Mensagens públicas de autoria da IA;310;;;quantidade
+14/11 a 14/12;Rafa como principal;Conversas com IA principal;2;;;quantidade
+14/11 a 14/12;Rafa como principal;Contatos distintos;2;;;quantidade
+14/11 a 14/12;Rafa como principal;Primeira fala da IA fora do expediente;0;2;0,0;quantidade
+14/11 a 14/12;Rafa como principal;Primeira saída da IA após entrada;2;2;100,0;quantidade
+14/11 a 14/12;Rafa como principal;Tempo mediano de primeira resposta;77,2;;;segundos
+14/11 a 14/12;Rafa como principal;Tempo de primeira resposta no percentil 90;98,1;;;segundos
+14/11 a 14/12;Rafa como principal;Primeira resposta da IA em até 60 segundos;1;2;50,0;quantidade
+14/11 a 14/12;Rafa como principal;Cliente voltou a falar em 24 horas;1;2;50,0;quantidade
+14/11 a 14/12;Rafa como principal;Repasses com 24 horas de observação;2;;;quantidade
+14/11 a 14/12;Rafa como principal;Resposta humana em até duas horas após repasse;1;2;50,0;quantidade
+14/11 a 14/12;Rafa como principal;Resposta humana em até 24 horas após repasse;1;2;50,0;quantidade
+14/11 a 14/12;Rafa como principal;Resposta humana após 24 horas até o corte;1;2;50,0;quantidade
+14/11 a 14/12;Rafa como principal;Sem resposta humana até o corte após repasse;0;2;0,0;quantidade
+14/11 a 14/12;Rafa como principal;Conversas com avaliação elegível;2;2;100,0;quantidade
+14/11 a 14/12;Rafa como principal;Nota automática média;8,5;;;pontos de 0 a 10
+14/11 a 14/12;Rafa como principal;Nota de 0 a 4;0;2;0,0;quantidade
+14/11 a 14/12;Rafa como principal;Nota de 5 a 6;0;2;0,0;quantidade
+14/11 a 14/12;Rafa como principal;Nota de 7 a 8;1;2;50,0;quantidade
+14/11 a 14/12;Rafa como principal;Nota de 9 a 10;1;2;50,0;quantidade
+14/11 a 14/12;Rafa como principal;Com três sinais positivos conforme página 3;0;2;0,0;quantidade
+14/11 a 14/12;Rafa como principal;Marcada como qualificada ao menos uma vez;0;2;0,0;quantidade
+14/11 a 14/12;Rafa em qualquer participação;Conversas com participação;5;;;quantidade
+14/11 a 14/12;Rafa em qualquer participação;Mensagens públicas de autoria da IA;8;;;quantidade
+14/11 a 14/12;Venda;Contatos da especialista;590;;;quantidade
+14/11 a 14/12;Venda;Com negócio aberto no período na mesma frente;90;590;15,25;quantidade
+14/11 a 14/12;Venda;Com negócio posterior à primeira fala da especialista;86;590;14,58;quantidade
+14/11 a 14/12;Venda;Com negócio posterior por uma hora ou mais;55;590;9,32;quantidade
+14/11 a 14/12;Venda;Com novo negócio em até sete dias completos;60;487;12,32;quantidade
+14/11 a 14/12;Venda;Negócios posteriores;88;;;quantidade
+14/11 a 14/12;Venda;Status do negócio em 15/12 — Perdido;44;88;50,0;quantidade
+14/11 a 14/12;Venda;Status do negócio em 15/12 — Em aberto;44;88;50,0;quantidade
+14/11 a 14/12;Venda;Status do negócio em 15/12 — Ganho;0;88;0,0;quantidade
+14/11 a 14/12;Venda;Etapa em 15/12 — CONTATO;52;88;59,09;quantidade
+14/11 a 14/12;Venda;Etapa em 15/12 — QUALIFICAR;20;88;22,73;quantidade
+14/11 a 14/12;Venda;Etapa em 15/12 — PROSPECTO;7;88;7,95;quantidade
+14/11 a 14/12;Venda;Etapa em 15/12 — REUNIÃO/VISITA;7;88;7,95;quantidade
+14/11 a 14/12;Venda;Etapa em 15/12 — VISITA REALIZADA;1;88;1,14;quantidade
+14/11 a 14/12;Venda;Etapa em 15/12 — NO-SHOW;1;88;1,14;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Tentativa de contato esgotadas (8);10;44;22,73;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Desistiu da compra;8;44;18,18;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Renda não declarada - Não consegue financiamento;5;44;11,36;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Cadastro por engano;4;44;9,09;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Comprou da concorrência;4;44;9,09;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Não se Adequa aos Meios de Fiança;3;44;6,82;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Apenas Pesquisa;3;44;6,82;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Postergou a compra;2;44;4,55;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Cliente de Locação;2;44;4,55;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Cliente não reside em Sinop;1;44;2,27;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Quer Locar em Outra Cidade;1;44;2,27;quantidade
+14/11 a 14/12;Venda;Motivo da perda — Parou de responder;1;44;2,27;quantidade
+14/11 a 14/12;Locação;Contatos da especialista;567;;;quantidade
+14/11 a 14/12;Locação;Com negócio aberto no período na mesma frente;287;567;50,62;quantidade
+14/11 a 14/12;Locação;Com negócio posterior à primeira fala da especialista;280;567;49,38;quantidade
+14/11 a 14/12;Locação;Com negócio posterior por uma hora ou mais;279;567;49,21;quantidade
+14/11 a 14/12;Locação;Com novo negócio em até sete dias completos;198;429;46,15;quantidade
+14/11 a 14/12;Locação;Negócios posteriores;304;;;quantidade
+14/11 a 14/12;Locação;Status do negócio em 15/12 — Perdido;275;304;90,46;quantidade
+14/11 a 14/12;Locação;Status do negócio em 15/12 — Em aberto;29;304;9,54;quantidade
+14/11 a 14/12;Locação;Status do negócio em 15/12 — Ganho;0;304;0,0;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 1 - CONSULTOR: Lead/Ligação/Presencial;167;304;54,93;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 1.1 - CONSULTOR: Qualificação;94;304;30,92;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 0 - CONSULTOR: Aguardando Produto (MÁX. 15 DIAS);16;304;5,26;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 2 - CONSULTOR: Liberação de Chave/Visita;10;304;3,29;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 3.1 - CONSULTOR: Recebimento Documentação do Cliente;4;304;1,32;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 3 - CONSULTOR: Negociação;3;304;0,99;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 3.1.1 - CONSULTOR: Documentação Reprovada;3;304;0,99;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 10 - GERÊNCIA COMERCIAL: Negócio Ganho;3;304;0,99;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 3.3 - CONSULTOR: Proposta do Interessado e Envio ao Proprietário;2;304;0,66;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 7 - ADMINISTRATIVO: Transferência de Energia e Água;1;304;0,33;quantidade
+14/11 a 14/12;Locação;Etapa em 15/12 — 6 - CONSULTOR: Apólice Seguro Incêndio;1;304;0,33;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Tentativa de contato esgotadas (8);117;275;42,55;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Parou de responder;69;275;25,09;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Desistiu da compra;25;275;9,09;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Postergou a compra;21;275;7,64;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Não temos o produto;13;275;4,73;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Comprou da concorrência;12;275;4,36;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Não se Adequa aos Meios de Fiança;6;275;2,18;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Tentativas de agendamento esgotadas;4;275;1,45;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Apenas Pesquisa;3;275;1,09;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Cadastro por engano;2;275;0,73;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Análise Reprovada;1;275;0,36;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Cliente de Vendas;1;275;0,36;quantidade
+14/11 a 14/12;Locação;Motivo da perda — Falta de Documentação;1;275;0,36;quantidade
